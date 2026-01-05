@@ -1,0 +1,85 @@
+body{
+    background-color: black;
+}
+
+model-viewer{
+    width: 100vw;
+    height: 100vh;
+}
+
+/* Corazón centrado */
+.heart {
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+}
+
+/* Carros flotando */
+.car {
+  width: 80px;
+  height: 80px;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  pointer-events: none; /* Para que no bloqueen el mouse */
+}
+
+.cc-credit{
+    position: fixed;
+    bottom: 4px;
+    right: 6px;
+    font-size: 9px;
+    color: rgba(255,255,255,0.35); /* ahora sí se ve un poquito */
+    z-index: 9999;
+    pointer-events: none;
+    user-select: none;
+    font-family: Arial, sans-serif;
+}
+
+#music-btn{
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: linear-gradient(135deg, #ff4b8b, #ff2f6d);
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 26px;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(255,80,150,0.7);
+    transition: 0.3s ease;
+    z-index: 9999;
+}
+
+#music-btn:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(255,80,150,1);
+}
+
+.mensaje-especial{
+    position: absolute; /* lo puedes mover por la pantalla */
+    top: 5%; 
+    left: 50%;
+    transform: translate(-50%, -50%); /* centra perfecto */
+    text-align: center;
+    font-family: 'Great Vibes', cursive; /* romántico y elegante */
+    font-size: 42px; /* tamaño grande para destacar */
+    color: #ff4b8b; /* rosa brillante sobre negro */
+    text-shadow: 2px 2px 10px rgba(255, 75, 139, 0.7); /* brillo sutil */
+    line-height: 1.4; /* separa un poco las líneas */
+    z-index: 10; /* por encima de tu 3D/galaxia */
+    pointer-events: none; /* no molesta al clickear otros elementos */
+}
+
+
+
+
+
+
+

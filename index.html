@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galaxia con Fotos y Corazón</title>
+  <link rel="stylesheet" href="style.css">
+  <div class="cc-credit">
+  “Need some space?” — Loïc Norgeot (CC BY 4.0)
+</div>
+<h1 class="mensaje-especial">
+  Sos la niña más bella del mundo<br>
+  Sos mi mundo, mi todo
+</h1>
+
+</head>
+<audio id="bg-music" loop>
+    <source src="Music/WhatsApp Video 2026-01-05 at 12.18.43 AM.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-btn">💖</button>
+
+<body>
+
+<!-- Galaxia -->
+<model-viewer 
+    src="need_some_space/maylin.gltf" 
+    camera-controls 
+    auto-rotate
+    id="galaxy">
+</model-viewer>
+
+<!-- Corazón en el centro -->
+<model-viewer 
+    src="" 
+    camera-controls 
+    auto-rotate 
+    class="heart">
+</model-viewer>
+
+
+<!-- Import model-viewer -->
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+<script>
+const music = document.getElementById("bg-music");
+const btn = document.getElementById("music-btn");
+
+let playing = false;
+
+btn.addEventListener("click", () => {
+    if(!playing){
+        music.play();
+        btn.innerHTML = "💗";
+    }else{
+        music.pause();
+        btn.innerHTML = "💖";
+    }
+    playing = !playing;
+});
+</script>
+
+
+</body>
+</html>
